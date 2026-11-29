@@ -2,7 +2,7 @@
 
 Painel de análise do mercado imobiliário de Belo Horizonte. Ele compara o que os imóveis **pedem** nos anúncios com o que eles **valem de fato**, a partir das vendas registradas no ITBI da prefeitura.
 
-🔗 **[Ver o dashboard em produção](https://imoveis-bh.netlify.app/)** · [nova versão](https://imoveis-bh.netlify.app/v2.html)
+🔗 🔗 **[Ver o dashboard em produção](https://imoveis-bh.netlify.app/v2.html)** · [versão clássica](https://imoveis-bh.netlify.app/)
 
 ## O que dá para fazer
 
